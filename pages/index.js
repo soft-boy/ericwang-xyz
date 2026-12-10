@@ -77,6 +77,7 @@ export default function Home() {
           <li><a href="https://github.com/soft-boy/agentschema">agentschema</a> - markdown file based ai-agent specification</li>
           <li><a href="https://github.com/soft-boy/noto-md">noto-md</a> - notion-style markdown file editor</li>
           <li><a href="https://sflasertaxi.com/">sf-laser-taxi</a> - 3D multiplayer autonomous car laser tag</li>
+          <li><a href="https://zombieland-2nbn.onrender.com/">zombieland</a> - 3D multiplayer zombie defense</li>
           <li><a href="https://ewurl.cc/">ew-url</a> - tinyurl, but made by me</li>
           <li><a href="https://github.com/soft-boy/zeta">zeta</a> - minimalistic ai-agent harness</li>
         </ul>
