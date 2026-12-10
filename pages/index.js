@@ -68,7 +68,7 @@ export default function Home() {
           />
           <div className="description">
             <div>spiritual seeker, traveler and artist</div>
-            <div>founder @ <a href="https://www.hellosystems.io/">hellosystems</a></div>
+            <div>creator @ <a href="https://tryagentbook.com/">agentbook</a></div>
           </div>
         </div>
         <div className="category">coding</div>
