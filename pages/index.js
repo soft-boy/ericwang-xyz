@@ -79,9 +79,6 @@ export default function Home() {
           <li><a href="https://sflasertaxi.com/">sf-laser-taxi</a> - 3D multiplayer autonomous car laser tag</li>
           <li><a href="https://ewurl.cc/">ew-url</a> - tinyurl, but made by me</li>
           <li><a href="https://github.com/soft-boy/zeta">zeta</a> - minimalistic ai-agent harness</li>
-          <li><a href="https://www.datamonster.me/">datamonster.me</a> - generate datamonsters</li>
-          <li><a href="https://github.com/soft-boy/breakout-dqn">breakout-dqn</a> - deep q-learning for breakout</li>
-          <li><a href="https://github.com/soft-boy/split_decisions">split_decisions</a> - solve time magazine puzzles</li>
         </ul>
         <div className="category">spirituality</div>
         <ul>
