@@ -67,8 +67,8 @@ export default function Home() {
             alt="profile"
           />
           <div className="description">
-            <div>spiritual seeker, traveler and artist</div>
             <div>creator @ <a href="https://tryagentbook.com/">agentbook</a></div>
+            <div>spiritual seeker, traveler and artist</div>
           </div>
         </div>
         <div className="category">coding</div>
@@ -249,7 +249,7 @@ export default function Home() {
         }
 
         a {
-          color: #112BAC;
+          color: #0000EE;
         }
       `}</style>
     </div>
